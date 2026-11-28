@@ -1,0 +1,44 @@
+============================================================
+Experiment : Exp 2 — Acute Stroke Baselines (Liu 2024, N=50)
+Timestamp  : 2026-11-28T17:14:20+02:00
+Directory  : /Users/didi/Desktop/dizertatie v1
+Python     : Python 3.12.16
+Command    : python -u -m src.exp2_stroke_baseline --only all --seed 42
+============================================================
+
+
+[Experiment 2A] Liu 2024 Acute Stroke (Within-Subject 5-Fold Stratified CV, 29 ch, 50 patients)
+  [ 1/50] sub-01: RiemannianTS=0.425 | EEGNet=0.350 | ShallowConvNet=0.450 | EEGConformer=0.425
+  [ 5/50] sub-05: RiemannianTS=0.425 | EEGNet=0.475 | ShallowConvNet=0.525 | EEGConformer=0.475
+  [10/50] sub-10: RiemannianTS=0.600 | EEGNet=0.575 | ShallowConvNet=0.475 | EEGConformer=0.475
+  [15/50] sub-15: RiemannianTS=0.550 | EEGNet=0.500 | ShallowConvNet=0.500 | EEGConformer=0.525
+  [20/50] sub-20: RiemannianTS=0.650 | EEGNet=0.525 | ShallowConvNet=0.600 | EEGConformer=0.550
+  [25/50] sub-25: RiemannianTS=0.650 | EEGNet=0.400 | ShallowConvNet=0.450 | EEGConformer=0.600
+  [30/50] sub-30: RiemannianTS=0.800 | EEGNet=0.500 | ShallowConvNet=0.600 | EEGConformer=0.575
+  [35/50] sub-35: RiemannianTS=0.375 | EEGNet=0.425 | ShallowConvNet=0.475 | EEGConformer=0.375
+  [40/50] sub-40: RiemannianTS=0.900 | EEGNet=0.675 | ShallowConvNet=0.675 | EEGConformer=0.825
+  [45/50] sub-45: RiemannianTS=0.700 | EEGNet=0.500 | ShallowConvNet=0.600 | EEGConformer=0.775
+  [50/50] sub-50: RiemannianTS=0.475 | EEGNet=0.350 | ShallowConvNet=0.425 | EEGConformer=0.475
+
+=== Stroke Within-Subject Summary (elapsed 2285.4s) ===
+  RiemannianTS    | Acc=0.534±0.153 | F1=0.532±0.153 | Kappa=0.067±0.305 | AUC=0.542±0.196
+  EEGNet          | Acc=0.500±0.095 | F1=0.493±0.096 | Kappa=-0.001±0.190 | AUC=0.509±0.113
+  ShallowConvNet  | Acc=0.519±0.107 | F1=0.510±0.111 | Kappa=0.038±0.214 | AUC=0.530±0.134
+  EEGConformer    | Acc=0.539±0.120 | F1=0.520±0.132 | Kappa=0.079±0.240 | AUC=0.542±0.153
+Saved: /Users/didi/Desktop/dizertatie v1/results/exp2_stroke_within_subject.csv
+
+[Experiment 2B] Liu 2024 Acute Stroke (Cross-Subject 5-Fold GroupKFold, 29 ch, 50 patients)
+  Fold 1/5 (10 test patients): RiemannianTS=0.487 | EEGNet=0.512 | ShallowConvNet=0.512 | EEGConformer=0.502
+  Fold 2/5 (10 test patients): RiemannianTS=0.525 | EEGNet=0.500 | ShallowConvNet=0.505 | EEGConformer=0.495
+  Fold 3/5 (10 test patients): RiemannianTS=0.560 | EEGNet=0.535 | ShallowConvNet=0.525 | EEGConformer=0.522
+  Fold 4/5 (10 test patients): RiemannianTS=0.497 | EEGNet=0.550 | ShallowConvNet=0.522 | EEGConformer=0.500
+  Fold 5/5 (10 test patients): RiemannianTS=0.557 | EEGNet=0.460 | ShallowConvNet=0.500 | EEGConformer=0.495
+
+=== Stroke Cross-Subject Summary (elapsed 1987.7s) ===
+  RiemannianTS    | Acc=0.526±0.094 | F1=0.507±0.102 | Kappa=0.051±0.187 | AUC=0.550±0.112
+  EEGNet          | Acc=0.511±0.080 | F1=0.496±0.081 | Kappa=0.023±0.160 | AUC=0.519±0.102
+  ShallowConvNet  | Acc=0.513±0.064 | F1=0.502±0.069 | Kappa=0.026±0.127 | AUC=0.522±0.075
+  EEGConformer    | Acc=0.503±0.040 | F1=0.397±0.080 | Kappa=0.006±0.079 | AUC=0.531±0.092
+Saved: /Users/didi/Desktop/dizertatie v1/results/exp2_stroke_cross_subject.csv
+
+Finished at: 2026-11-28T18:25:36+02:00

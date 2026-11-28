@@ -1,0 +1,41 @@
+============================================================
+Experiment : Exp 3 — Transfer Learning (PhysioNet 109 -> Stroke 50)
+Timestamp  : 2026-11-28T21:33:03+02:00
+Directory  : /Users/didi/Desktop/dizertatie v1
+Python     : Python 3.12.16
+Command    : python -u -m src.exp3_transfer_learning --only all --seed 42
+============================================================
+
+
+[Pre-training] Found existing PhysioNet checkpoints in results/pretrained/. Skipping.
+
+[Experiment 3A] Zero-Shot Transfer: Healthy PhysioNet -> Acute Stroke Liu 2024 (29 ch, 50 patients)
+
+=== Zero-Shot Transfer Summary (elapsed 5.9s) ===
+  RiemannianTS    | Acc=0.520±0.094 | F1=0.507±0.097 | Kappa=0.041±0.187 | AUC=0.524±0.113
+  EEGNet          | Acc=0.555±0.084 | F1=0.543±0.090 | Kappa=0.111±0.167 | AUC=0.577±0.113
+  ShallowConvNet  | Acc=0.527±0.086 | F1=0.516±0.089 | Kappa=0.054±0.172 | AUC=0.545±0.118
+  EEGConformer    | Acc=0.537±0.094 | F1=0.526±0.098 | Kappa=0.075±0.188 | AUC=0.556±0.125
+Saved: /Users/didi/Desktop/dizertatie v1/results/exp3_transfer_zeroshot.csv
+
+[Experiment 3B] Few-Shot Transfer (Fine-Tuning): PhysioNet -> Acute Stroke (5-Fold Stratified CV, 29 ch, 50 patients)
+  [ 1/50] sub-01: RiemannianTS=0.450 | EEGNet=0.425 | ShallowConvNet=0.575 | EEGConformer=0.500
+  [ 5/50] sub-05: RiemannianTS=0.450 | EEGNet=0.425 | ShallowConvNet=0.475 | EEGConformer=0.300
+  [10/50] sub-10: RiemannianTS=0.700 | EEGNet=0.550 | ShallowConvNet=0.600 | EEGConformer=0.600
+  [15/50] sub-15: RiemannianTS=0.525 | EEGNet=0.375 | ShallowConvNet=0.450 | EEGConformer=0.550
+  [20/50] sub-20: RiemannianTS=0.650 | EEGNet=0.700 | ShallowConvNet=0.550 | EEGConformer=0.650
+  [25/50] sub-25: RiemannianTS=0.600 | EEGNet=0.700 | ShallowConvNet=0.675 | EEGConformer=0.600
+  [30/50] sub-30: RiemannianTS=0.825 | EEGNet=0.700 | ShallowConvNet=0.750 | EEGConformer=0.625
+  [35/50] sub-35: RiemannianTS=0.500 | EEGNet=0.475 | ShallowConvNet=0.525 | EEGConformer=0.425
+  [40/50] sub-40: RiemannianTS=0.700 | EEGNet=0.600 | ShallowConvNet=0.650 | EEGConformer=0.625
+  [45/50] sub-45: RiemannianTS=0.575 | EEGNet=0.500 | ShallowConvNet=0.500 | EEGConformer=0.575
+  [50/50] sub-50: RiemannianTS=0.550 | EEGNet=0.625 | ShallowConvNet=0.675 | EEGConformer=0.525
+
+=== Few-Shot Transfer Summary (elapsed 3518.2s) ===
+  RiemannianTS    | Acc=0.530±0.128 | F1=0.528±0.129 | Kappa=0.061±0.256 | AUC=0.527±0.175
+  EEGNet          | Acc=0.559±0.095 | F1=0.556±0.096 | Kappa=0.118±0.189 | AUC=0.581±0.111
+  ShallowConvNet  | Acc=0.549±0.111 | F1=0.546±0.112 | Kappa=0.098±0.222 | AUC=0.567±0.132
+  EEGConformer    | Acc=0.558±0.112 | F1=0.552±0.115 | Kappa=0.116±0.223 | AUC=0.560±0.138
+Saved: /Users/didi/Desktop/dizertatie v1/results/exp3_transfer_fewshot.csv
+
+Finished at: 2026-11-28T22:31:49+02:00

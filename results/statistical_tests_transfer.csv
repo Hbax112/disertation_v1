@@ -1,0 +1,13 @@
+Comparison,Model,Delta Acc (%),Improved (N/50),p_acc (raw),Delta AUC,p_auc (raw),p_acc (Holm),Sig(Acc),p_auc (Holm),Sig(AUC)
+Zero-Shot TL (3A) vs Stroke Cross (2B),RiemannianTS,-0.5,23,0.92781,-0.027,0.13084,0.92781,ns,0.39253,ns
+Zero-Shot TL (3A) vs Stroke Cross (2B),EEGNet,4.4,28,0.01268,0.058,0.00414,0.05071,ns,0.01657,*
+Zero-Shot TL (3A) vs Stroke Cross (2B),ShallowConvNet,1.4,25,0.31971,0.024,0.32242,0.63943,ns,0.48168,ns
+Zero-Shot TL (3A) vs Stroke Cross (2B),EEGConformer,3.45,30,0.03428,0.026,0.24084,0.10285,ns,0.48168,ns
+Few-Shot TL (3B) vs Stroke Within (2A),RiemannianTS,-0.3,23,0.83093,-0.015,0.32242,0.83093,ns,0.64483,ns
+Few-Shot TL (3B) vs Stroke Within (2A),EEGNet,5.95,30,0.00363,0.072,0.00535,0.01452,*,0.02139,*
+Few-Shot TL (3B) vs Stroke Within (2A),ShallowConvNet,3.0,22,0.09968,0.037,0.10816,0.29904,ns,0.32447,ns
+Few-Shot TL (3B) vs Stroke Within (2A),EEGConformer,1.85,28,0.13966,0.018,0.35658,0.29904,ns,0.64483,ns
+Few-Shot TL (3B) vs Zero-Shot TL (3A),RiemannianTS,1.0,20,0.78565,0.003,0.80929,1.0,ns,1.0,ns
+Few-Shot TL (3B) vs Zero-Shot TL (3A),EEGNet,0.35,19,0.96845,0.004,0.55054,1.0,ns,1.0,ns
+Few-Shot TL (3B) vs Zero-Shot TL (3A),ShallowConvNet,2.2,27,0.05168,0.022,0.32961,0.20671,ns,1.0,ns
+Few-Shot TL (3B) vs Zero-Shot TL (3A),EEGConformer,2.05,25,0.07302,0.004,0.70165,0.21905,ns,1.0,ns

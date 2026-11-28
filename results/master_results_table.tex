@@ -1,0 +1,30 @@
+\begin{tabular}{llrllll}
+\toprule
+Experiment & Model & N & Accuracy & Macro-F1 & Kappa & ROC-AUC \\
+\midrule
+1A: Healthy Within (BCI IV-2a) & RiemannianTS & 9 & 76.6 ± 14.4 & 76.5 ± 14.4 & 0.532 ± 0.287 & 0.822 ± 0.139 \\
+1A: Healthy Within (BCI IV-2a) & EEGNet & 9 & 72.5 ± 17.9 & 72.3 ± 18.3 & 0.451 ± 0.358 & 0.772 ± 0.190 \\
+1A: Healthy Within (BCI IV-2a) & ShallowConvNet & 9 & 79.9 ± 15.8 & 79.9 ± 15.8 & 0.599 ± 0.316 & 0.845 ± 0.159 \\
+1A: Healthy Within (BCI IV-2a) & EEGConformer & 9 & 78.5 ± 19.6 & 75.9 ± 23.8 & 0.571 ± 0.392 & 0.863 ± 0.161 \\
+1B: Healthy Cross (PhysioNet) & RiemannianTS & 109 & 69.6 ± 13.1 & 69.3 ± 13.2 & 0.392 ± 0.262 & 0.761 ± 0.133 \\
+1B: Healthy Cross (PhysioNet) & EEGNet & 109 & 79.7 ± 10.6 & 79.5 ± 10.8 & 0.594 ± 0.213 & 0.868 ± 0.107 \\
+1B: Healthy Cross (PhysioNet) & ShallowConvNet & 109 & 75.1 ± 11.3 & 74.8 ± 11.5 & 0.501 ± 0.226 & 0.825 ± 0.119 \\
+1B: Healthy Cross (PhysioNet) & EEGConformer & 109 & 71.5 ± 14.1 & 70.8 ± 14.7 & 0.430 ± 0.282 & 0.778 ± 0.151 \\
+2A: Stroke Within (Liu 2024) & RiemannianTS & 50 & 53.4 ± 15.3 & 53.2 ± 15.3 & 0.067 ± 0.305 & 0.542 ± 0.196 \\
+2A: Stroke Within (Liu 2024) & EEGNet & 50 & 50.0 ± 9.5 & 49.3 ± 9.6 & -0.001 ± 0.190 & 0.509 ± 0.113 \\
+2A: Stroke Within (Liu 2024) & ShallowConvNet & 50 & 51.9 ± 10.7 & 51.0 ± 11.1 & 0.038 ± 0.214 & 0.530 ± 0.134 \\
+2A: Stroke Within (Liu 2024) & EEGConformer & 50 & 53.9 ± 12.0 & 52.0 ± 13.2 & 0.079 ± 0.240 & 0.542 ± 0.153 \\
+2B: Stroke Cross (Liu 2024) & RiemannianTS & 50 & 52.6 ± 9.4 & 50.7 ± 10.2 & 0.051 ± 0.187 & 0.550 ± 0.112 \\
+2B: Stroke Cross (Liu 2024) & EEGNet & 50 & 51.1 ± 8.0 & 49.6 ± 8.1 & 0.023 ± 0.160 & 0.519 ± 0.102 \\
+2B: Stroke Cross (Liu 2024) & ShallowConvNet & 50 & 51.3 ± 6.4 & 50.2 ± 6.9 & 0.026 ± 0.127 & 0.522 ± 0.075 \\
+2B: Stroke Cross (Liu 2024) & EEGConformer & 50 & 50.3 ± 4.0 & 39.7 ± 8.0 & 0.006 ± 0.079 & 0.531 ± 0.092 \\
+3A: Zero-Shot TL (Healthy→Stroke) & RiemannianTS & 50 & 52.0 ± 9.4 & 50.7 ± 9.7 & 0.041 ± 0.187 & 0.524 ± 0.113 \\
+3A: Zero-Shot TL (Healthy→Stroke) & EEGNet & 50 & 55.5 ± 8.4 & 54.3 ± 9.0 & 0.111 ± 0.167 & 0.577 ± 0.113 \\
+3A: Zero-Shot TL (Healthy→Stroke) & ShallowConvNet & 50 & 52.7 ± 8.6 & 51.6 ± 8.9 & 0.054 ± 0.172 & 0.545 ± 0.118 \\
+3A: Zero-Shot TL (Healthy→Stroke) & EEGConformer & 50 & 53.8 ± 9.4 & 52.6 ± 9.8 & 0.075 ± 0.188 & 0.556 ± 0.125 \\
+3B: Few-Shot TL (Healthy→Stroke) & RiemannianTS & 50 & 53.0 ± 12.8 & 52.8 ± 12.9 & 0.061 ± 0.256 & 0.527 ± 0.175 \\
+3B: Few-Shot TL (Healthy→Stroke) & EEGNet & 50 & 55.9 ± 9.5 & 55.6 ± 9.6 & 0.118 ± 0.189 & 0.581 ± 0.111 \\
+3B: Few-Shot TL (Healthy→Stroke) & ShallowConvNet & 50 & 54.9 ± 11.1 & 54.6 ± 11.2 & 0.098 ± 0.222 & 0.567 ± 0.132 \\
+3B: Few-Shot TL (Healthy→Stroke) & EEGConformer & 50 & 55.8 ± 11.2 & 55.2 ± 11.5 & 0.116 ± 0.223 & 0.560 ± 0.138 \\
+\bottomrule
+\end{tabular}

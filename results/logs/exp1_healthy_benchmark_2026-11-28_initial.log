@@ -1,0 +1,41 @@
+============================================================
+Experiment : Exp 1 — Healthy Benchmarks (BCI IV-2a & PhysioNet)
+Timestamp  : 2026-11-28 (initial manual run, archived retroactively)
+Directory  : /Users/didi/Desktop/dizertatie v1
+Python     : Python 3.12 (.venv) | Device: mps
+Command    : python -m src.exp1_healthy_benchmark
+============================================================
+
+[Experiment 1A] BCI Competition IV-2a (Within-Subject T -> E, 22 ch, 9 subjects)
+  A01: RiemannianTS=0.826 | EEGNet=0.444 | ShallowConvNet=0.896 | EEGConformer=0.917
+  A02: RiemannianTS=0.604 | EEGNet=0.542 | ShallowConvNet=0.542 | EEGConformer=0.500
+  A03: RiemannianTS=0.979 | EEGNet=0.965 | ShallowConvNet=0.993 | EEGConformer=0.965
+  A04: RiemannianTS=0.708 | EEGNet=0.646 | ShallowConvNet=0.715 | EEGConformer=0.618
+  A05: RiemannianTS=0.562 | EEGNet=0.688 | ShallowConvNet=0.667 | EEGConformer=0.549
+  A06: RiemannianTS=0.701 | EEGNet=0.694 | ShallowConvNet=0.674 | EEGConformer=0.681
+  A07: RiemannianTS=0.750 | EEGNet=0.715 | ShallowConvNet=0.819 | EEGConformer=0.924
+  A08: RiemannianTS=0.965 | EEGNet=0.965 | ShallowConvNet=0.986 | EEGConformer=0.993
+  A09: RiemannianTS=0.799 | EEGNet=0.868 | ShallowConvNet=0.903 | EEGConformer=0.924
+
+=== BCI IV-2a Summary (elapsed 416.7s) ===
+  RiemannianTS    | Acc=0.766±0.144 | F1=0.765±0.144 | Kappa=0.532±0.287 | AUC=0.822±0.139
+  EEGNet          | Acc=0.725±0.179 | F1=0.723±0.183 | Kappa=0.451±0.358 | AUC=0.772±0.190
+  ShallowConvNet  | Acc=0.799±0.158 | F1=0.799±0.158 | Kappa=0.599±0.316 | AUC=0.845±0.159
+  EEGConformer    | Acc=0.785±0.196 | F1=0.759±0.238 | Kappa=0.571±0.392 | AUC=0.863±0.161
+Saved: results/exp1_bci_iv_2a_within_subject.csv
+
+[Experiment 1B] PhysioNet EEGMMIDB (Cross-Subject 5-Fold GroupKFold, 29 stroke-common ch, 109 subjects)
+  Fold 1/5 (22 test subjs): RiemannianTS=0.692 | EEGNet=0.808 | ShallowConvNet=0.764 | EEGConformer=0.734
+  Fold 2/5 (21 test subjs): RiemannianTS=0.670 | EEGNet=0.768 | ShallowConvNet=0.704 | EEGConformer=0.661
+  Fold 3/5 (22 test subjs): RiemannianTS=0.716 | EEGNet=0.803 | ShallowConvNet=0.773 | EEGConformer=0.736
+  Fold 4/5 (22 test subjs): RiemannianTS=0.684 | EEGNet=0.804 | ShallowConvNet=0.740 | EEGConformer=0.695
+  Fold 5/5 (22 test subjs): RiemannianTS=0.718 | EEGNet=0.799 | ShallowConvNet=0.770 | EEGConformer=0.745
+
+=== PhysioNet Cross-Subject Summary (elapsed 9976.7s) ===
+  RiemannianTS    | Acc=0.696±0.131 | F1=0.693±0.132 | Kappa=0.392±0.262 | AUC=0.761±0.133
+  EEGNet          | Acc=0.797±0.106 | F1=0.795±0.108 | Kappa=0.594±0.213 | AUC=0.868±0.107
+  ShallowConvNet  | Acc=0.751±0.113 | F1=0.748±0.115 | Kappa=0.501±0.226 | AUC=0.825±0.119
+  EEGConformer    | Acc=0.715±0.141 | F1=0.708±0.147 | Kappa=0.430±0.282 | AUC=0.778±0.151
+Saved: results/exp1_physionet_cross_subject.csv
+
+Total elapsed: 10393.4s (~2h 53m)
